@@ -63,9 +63,6 @@ Shoes also have optional `image_url`, `product_url`, `official_url` and `descrip
 6. A missing spec never counts as a match. Results are sorted by score (ties: dataset score, then model name).
 
 ## Group members
-| Name | NIM | Class | Contribution |
-|------|-----|-------|--------------|
-| (fill in) | (fill in) | (fill in) | (describe the work you actually did) |
-| (fill in) | (fill in) | (fill in) | (describe the work you actually did) |
-
-> Never commit `.env` or any credentials. `.env.example` is safe to commit.
+| Name | NIM | Class |
+|------|-----|-------|
+| ARKHAN ARKHADIRA | 10124705 | IF-5 |
