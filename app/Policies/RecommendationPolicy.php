@@ -1,0 +1,19 @@
+<?php
+
+namespace App\Policies;
+
+use App\Models\Recommendation;
+use App\Models\User;
+
+class RecommendationPolicy
+{
+    public function view(User $user, Recommendation $recommendation): bool
+    {
+        return $user->id === $recommendation->user_id;
+    }
+
+    public function delete(User $user, Recommendation $recommendation): bool
+    {
+        return $user->id === $recommendation->user_id;
+    }
+}

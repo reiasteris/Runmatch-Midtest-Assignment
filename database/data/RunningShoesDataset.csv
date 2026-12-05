@@ -1,0 +1,50 @@
+#,Brand,Model,Release,Category,Weight,Drop,Stack,Carbon,Midsole,Outsole,Score,MSRP (IDR)
+1,Nike,Alphafly 4,2026-09-17 Global,Racing,188 g,8 mm,39 mm,Yes,ZoomX LT / ZoomX / Air Zoom,FastShot,92,Rp5.148.136
+2,Nike,Alphafly 3,2024-01-04 Global,Racing,218 g,8 mm,40 mm,Yes,ZoomX / Air Zoom,Fast Shot,93,Rp5.423.929
+3,Nike,Vaporfly 4,2025-02-26 JP,Racing,190 g,6 mm,35 mm,Yes,ZoomX,blown rubber,93,Rp4.780.412
+4,Nike,Zoom Fly 6,2024-11-01 Global,Speed Trainer,265 g,8 mm,42 mm,Yes,ZoomX / SR-02,thin rubber,88,Rp3.309.516
+5,Nike,Pegasus 42,2026-04-09 JP,Daily Trainer,300 g,10 mm,37 mm,No,ReactX / Air Zoom,Waffle outsole / high-abrasion rubber,80,Rp2.665.999
+6,Nike,Pegasus 41,2024-06-05 JP,Daily Trainer,297 g,10 mm,37 mm,No,ReactX / Air Zoom,Waffle-inspired rubber,85,Rp2.574.068
+7,Nike,Vomero 18,2025-02-27 JP,Max Cushion,325 g,10 mm,46 mm,No,ZoomX / ReactX,Rubber,90,Rp2.757.930
+8,adidas,ADIZERO ADIOS PRO 5,2026-09-22 Global,Racing,177 g,4 mm,39 mm,Yes,LIGHTSTRIKE PRO,LIGHTTRAXION / Continental,91,Rp5.056.205
+9,adidas,Adizero Adios Pro 4,2025-01 Global,Racing,200 g,6 mm,39 mm,Yes,LIGHTSTRIKE PRO,LIGHTTRAXION / Continental,93,Rp4.596.550
+10,adidas,Adizero EVO SL 2,2026-12-01 AU,Speed Trainer,220 g,6 mm,39 mm,No,LIGHTSTRIKE PRO,Continental / LIGHTTRAXION,91,Rp2.757.930
+11,adidas,Adizero EVO SL,2024-09-25 JP,Speed Trainer,224 g,6.5 mm,38.5 mm,No,LIGHTSTRIKE PRO,Continental / clear rubber,94,Rp2.757.930
+12,adidas,Adizero Boston 13,2025-04-18 JP,Speed Trainer,255 g,6 mm,36 mm,No,LIGHTSTRIKE PRO / LIGHTSTRIKE,LIGHTTRAXION / Continental,88,Rp2.941.792
+13,adidas,Terrex Agravic Speed Ultra,2024-04-01 Global,Trail,270 g,8 mm,42 mm,Yes,LIGHTSTRIKE PRO,Continental Rubber,87,Rp4.044.964
+14,New Balance,SuperComp Elite v6,2026-07-27,Racing,198 g,8 mm,40 mm,Yes,Infinion Foam,Ultrathin grippy outsole,87,Rp5.056.021
+15,New Balance,FuelCell SuperComp Elite v5,2025-08-07 Global,Racing,214.9 g,8 mm,40 mm,Yes,FuelCell PEBA,Lightweight outsole material (1.7 mm),85,Rp4.872.159
+16,New Balance,FuelCell Rebel v5,2025-05-16 Global,Speed Trainer,223 g,6 mm,35 mm,No,FuelCell PEBA / EVA,rubber,86,Rp2.665.815
+17,New Balance,Fresh Foam X 1080v14,2024-10-10 JP,Max Cushion,298 g,6 mm,38 mm,No,Fresh Foam X,Ndurance / rubber,83,Rp3.033.723
+18,New Balance,Fresh Foam X 880v15,2025-03-07 JP,Daily Trainer,304 g,6 mm,40 mm,No,Fresh Foam X,NDurance rubber,82,Rp2.574.068
+19,Puma,FAST-R NITRO Elite 3,2025-04-25 JP,Racing,170 g,8 mm,40 mm,Yes,NITROFOAM ELITE,PUMAGRIP,92,Rp5.515.860
+20,Puma,Deviate NITRO Elite 4,2026-02-12 Global,Racing,170 g,8 mm,40 mm,Yes,NITROFOAM ELITE,PUMAGRIP,89,Rp4.596.550
+21,Puma,Deviate NITRO Elite 3,2024-07-19 JP,Racing,194 g,8 mm,40 mm,Yes,NITROFOAM ELITE,PUMAGRIP,84,Rp4.228.826
+22,Puma,Deviate NITRO 4,2026-01-23 Global,Speed Trainer,250 g,8 mm,38 mm,Yes,NITROFOAM,PUMAGRIP,85,Rp3.125.654
+23,Puma,MagMax NITRO 2,2025-12-01 Global,Max Cushion,275 g,8 mm,46 mm,No,NITROFOAM,PUMAGRIP,83,Rp3.309.516
+24,ASICS,METASPEED SKY TOKYO,2025-07-25 JP,Racing,170 g,5 mm,39.5 mm,Yes,FF LEAP / FF TURBO PLUS,ASICSGRIP,92,Rp4.964.274
+25,ASICS,METASPEED EDGE TOKYO,2025-07-25 JP,Racing,170 g,5 mm,39.5 mm,Yes,FF LEAP / FF TURBO PLUS,ASICSGRIP,92,Rp4.964.274
+26,ASICS,NOVABLAST 6,2026-07-01 Global,Daily Trainer,253 g,8 mm,41.5 mm,No,FF TURBO SQUARED / FF BLAST MAX,ASICSGRIP / AHAR LO,93,Rp2.849.861
+27,ASICS,GEL-NIMBUS 28,2026-01-09 JP,Max Cushion,281 g,8 mm,43.5 mm,No,FF BLAST PLUS / PureGEL,HYBRID ASICSGRIP,86,Rp3.125.654
+28,ASICS,GEL-KAYANO 33,2026-06-01,Stability,298 g,8 mm,43.5 mm,No,FF BLAST MAX / FF BLAST PLUS,HYBRID ASICSGRIP,86,Rp3.125.654
+29,ASICS,MAGIC SPEED 5,2025-12-05 JP,Speed Trainer,196 g,7 mm,37.5 mm,Yes,FF LEAP / FF BLAST PLUS,ASICSGRIP,86,Rp3.309.516
+30,HOKA,Rocket X 3,2025-07-02 JP,Racing,226 g,7 mm,41 mm,Yes,dual-density PEBA,high-grip rubber,88,Rp4.596.550
+31,HOKA,Mach 7,2026-03-03 JP,Speed Trainer,237 g,5 mm,37 mm,No,super-critically foamed EVA,sticky rubber / Durabrasion rubber,90,Rp2.665.999
+32,HOKA,Clifton 11,2026-07-01 JP,Daily Trainer,283 g,8 mm,42 mm,No,compression molded EVA,abrasion rubber,85,Rp2.849.861
+33,Brooks,Ghost 18,2026-04-30,Daily Trainer,289.2 g,10 mm,36 mm,No,DNA LOFT v3,RoadTack rubber,86,Rp2.757.930
+34,Brooks,Glycerin 23,2026-02-02,Max Cushion,300 g,8 mm,38 mm,No,DNA TUNED,RoadTack rubber,85,Rp3.217.585
+35,Brooks,Glycerin Max 3,2026-10-30 UK,Max Cushion,303.3 g,6 mm,45 mm,No,DNA RISE TUNED,Rubber,84,Rp3.677.240
+36,Saucony,Endorphin Elite 3,2026-06-01,Racing,204 g,8 mm,39.5 mm,Yes,IncrediRUN,PWRTRAC,92,Rp5.331.998
+37,Saucony,Endorphin Pro 5,2026-03-01 CN,Racing,206 g,8 mm,39.5 mm,Yes,PWRRUN PB / PWRRUN HG,PWRTRAC,91,Rp4.412.688
+38,Saucony,Endorphin Speed 6,2026-10-15,Speed Trainer,233 g,8 mm,38 mm,No,PWRRUN PBX,XT-900,91,Rp3.217.585
+39,Saucony,Triumph 24,2026-06-01,Max Cushion,250 g,10 mm,43 mm,No,incrediLUX,XT-900,92,Rp3.125.654
+40,Saucony,Ride 19,2026-01-02,Daily Trainer,255 g,8 mm,36 mm,No,PWRRUN+,XT-900,88,Rp2.665.999
+41,On,Cloudboom Strike 2,2026-07-30 Global,Racing,191 g,5 mm,39 mm,Yes,CloudTec Sphere / Helion HF,carbon nanotube rubber,88,Rp4.596.550
+42,On,Cloudmonster 3 Hyper,2026-03-19 Global,Speed Trainer,274 g,6 mm,39.5 mm,No,CloudTec / Helion HF / Helion,rubber,90,Rp4.044.964
+43,On,Cloudmonster 3,2026-03-05 Global,Max Cushion,295 g,6 mm,35 mm,No,CloudTec / Dual-density Helion,Compressed rubber,82,Rp3.493.378
+44,On,Cloudflow 5,2025-07-03 JP,Speed Trainer,278 g,8 mm,36 mm,No,CloudTec / Helion HF,grip rubber,74,Rp3.309.516
+45,On,Cloudultra 3,2025-07-03 Global,Trail,295 g,6 mm,32 mm,No,CloudTec / Helion HF,Missiongrip,81,Rp3.493.378
+46,Mizuno,MIZUNO NEO VISTA 3,2026-06-19 JP,Speed Trainer,265 g,8 mm,44.5 mm,No,MIZUNO ENERZY NXT,X10,83,Rp3.677.240
+47,Mizuno,MIZUNO NEO ZEN 2,2026-01-16 JP,Daily Trainer,245 g,6 mm,40.5 mm,No,MIZUNO ENERZY NXT,X10,79,Rp2.941.792
+48,Mizuno,Wave Rider 30,2026-08-21 JP,Daily Trainer,265 g,8 mm,42.5 mm,No,MIZUNO ENERZY NXT,X10,83,Rp2.757.930
+49,Mizuno,Wave Inspire 22,2026-01-09 JP,Stability,293 g,10 mm,38.5 mm,No,MIZUNO ENERZY NXT,X10,83,Rp2.757.930
