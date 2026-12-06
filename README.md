@@ -1,7 +1,7 @@
 # RunMatch
 
 **Web-based running shoe recommendation system** built with Laravel, MySQL and Bootstrap 5.
-Course project: *Tugas Pengganti UTS - Pembuatan Aplikasi Web Menggunakan Laravel*.
+Course project: Tugas Pengganti UTS - Pembuatan Aplikasi Web Menggunakan Laravel.
 
 ## Description
 RunMatch helps runners choose a shoe without comparing specification tables by hand.
