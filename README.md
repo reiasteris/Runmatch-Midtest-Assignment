@@ -1,44 +1,44 @@
 # RunMatch
 
-**Web-based running shoe recommendation system** built with Laravel, MySQL and Bootstrap 5.
-Course project: Tugas Pengganti UTS - Pembuatan Aplikasi Web Menggunakan Laravel.
+**Sistem rekomendasi sepatu lari berbasis web** yang dibangun dengan Laravel, MySQL, dan Bootstrap 5.
+Proyek mata kuliah: *Tugas Pengganti UTS - Pembuatan Aplikasi Web Menggunakan Laravel*.
 
-## Description
-RunMatch helps runners choose a shoe without comparing specification tables by hand.
-A user saves one or more preference profiles (purpose, budget, weight, heel drop, cushioning,
-carbon plate, brand) and receives a ranked list of shoes with a matching score from 0 to 100
-and a breakdown that explains the score. Administrators manage the shoe database
-(49 shoes imported from `database/data/RunningShoesDataset.csv`).
+## Deskripsi
+RunMatch membantu pelari memilih sepatu tanpa perlu membandingkan tabel spesifikasi secara manual.
+User menyimpan satu atau lebih profil preferensi (tujuan, budget, bobot, heel drop, cushioning,
+carbon plate, merek) dan menerima daftar sepatu yang diurutkan dengan skor kecocokan 0 sampai 100
+beserta rincian yang menjelaskan skor tersebut. Administrator mengelola database sepatu
+(49 sepatu diimpor dari `database/data/RunningShoesDataset.csv`).
 
-## Main features
-- Registration, login and logout (Laravel session authentication, hashed passwords, CSRF protection)
-- Two roles: **user** and **admin** (role middleware + policies)
-- User: CRUD of preference profiles, generate recommendations, ranked results with score explanation,
-  shoe detail page, recommendation history (view and delete)
-- Admin: dashboard, CRUD of shoes and brands, search / filter / pagination
-- Redesigned interface ("RunMatch Performance"): landing page, dashboard, step-by-step preference form in plain language,
-  shoe cards with match percentage and a plain-language explanation of every result, sorting and filtering of results,
-  public shoe catalog with search, shoe detail page that explains each spec, and a restyled admin area
-- All 49 seeded shoes include product images, store/official links, and descriptions out of the box (admins can also add or edit them with live image preview; shoes without an image display a clean placeholder)
-- Form validation on every create/update form
-- Recommendation history keeps a snapshot, so later edits to shoes or preferences do not change old results
+## Fitur utama
+- Registrasi, login, dan logout (autentikasi session Laravel, password di-hash, proteksi CSRF)
+- Dua role: **user** dan **admin** (role middleware + policy)
+- User: CRUD profil preferensi, generate rekomendasi, hasil berurutan dengan penjelasan skor,
+  halaman detail sepatu, riwayat rekomendasi (lihat dan hapus)
+- Admin: dashboard, CRUD sepatu dan merek, search / filter / pagination
+- Antarmuka yang didesain ulang ("RunMatch Performance"): landing page, dashboard, form preferensi bertahap dengan bahasa sederhana,
+  kartu sepatu dengan persentase kecocokan dan penjelasan sederhana untuk setiap hasil, sorting dan filter hasil,
+  katalog sepatu publik dengan search, halaman detail sepatu yang menjelaskan setiap spesifikasi, dan area admin dengan tampilan baru
+- Semua 49 sepatu hasil seed sudah dilengkapi gambar produk, link toko/resmi, dan deskripsi sejak awal (admin juga bisa menambah atau mengeditnya dengan live preview gambar; sepatu tanpa gambar menampilkan placeholder yang rapi)
+- Validasi form pada setiap form create/update
+- Riwayat rekomendasi menyimpan snapshot, sehingga perubahan data sepatu atau preferensi di kemudian hari tidak mengubah hasil lama
 
-## Technologies
-PHP 8.2+, Laravel 12, MySQL / MariaDB (XAMPP), Eloquent ORM, Blade (with reusable components), Bootstrap 5.3 (CDN) plus `public/css/runmatch.css`, Inter font (Google Fonts), PHPUnit.
+## Teknologi
+PHP 8.2+, Laravel 12, MySQL / MariaDB (XAMPP), Eloquent ORM, Blade (dengan component yang dapat dipakai ulang), Bootstrap 5.3 (CDN) ditambah `public/css/runmatch.css`, font Inter (Google Fonts), PHPUnit.
 
-## How to run
-See [INSTALL.md](INSTALL.md) for the full step-by-step guide. In short:
+## Cara menjalankan
+Lihat [INSTALL.md](INSTALL.md) untuk panduan lengkap langkah demi langkah. Singkatnya:
 
 ```bash
 composer create-project laravel/laravel:^12.0 runmatch
-# copy the files of this repository over the new project, then:
-cp .env.example .env          # edit the DB_* values for XAMPP MySQL
+# salin file repository ini ke atas project baru, lalu:
+cp .env.example .env          # ubah nilai DB_* sesuai MySQL XAMPP
 php artisan key:generate
 php artisan migrate:fresh --seed
 php artisan serve
 ```
 
-Demo accounts (created by the seeder, local use only):
+Akun demo (dibuat oleh seeder, hanya untuk penggunaan lokal):
 
 | Role  | Email                | Password |
 |-------|----------------------|----------|
@@ -48,19 +48,19 @@ Demo accounts (created by the seeder, local use only):
 ## Database
 `users` 1-N `preferences`; `users` 1-N `recommendations`; `preferences` 1-N `recommendations`;
 `recommendations` 1-N `recommendation_items`; `shoes` 1-N `recommendation_items`; `brands` 1-N `shoes`.
-Shoes also have optional `image_url`, `product_url`, `official_url` and `description` columns.
+Tabel `shoes` juga memiliki kolom opsional `image_url`, `product_url`, `official_url`, dan `description`.
 
-## Recommendation algorithm
-1. **Hard filters** remove shoes completely: maximum budget (shoes without a price are excluded) and preferred brand.
-2. Each remaining shoe is scored 0-1 on every criterion the user chose. "Any" criteria are skipped.
-3. Base weights: purpose 35, cushioning 20, weight 15, heel drop 15, carbon plate 10, overall score 5.
-   The weights of the active criteria are rescaled to total 100, so the final score is always 0-100.
-4. Bands: cushioning by stack height (low < 38 mm, medium 38-41.9, high >= 42); weight (light < 230 g,
-   medium 230-279.9, heavy >= 280); heel drop (low <= 6 mm, medium <= 8, high > 8).
-   An exact band earns full credit, a neighbouring band half credit.
-5. Purpose: exact category = full credit, related category = half credit. Cushioning combines 60% stack band
-   and 40% category profile (Max Cushion = high, Daily/Stability = medium, Speed/Racing = low).
-6. A missing spec never counts as a match. Results are sorted by score (ties: dataset score, then model name).
+## Algoritma rekomendasi
+1. **Hard filter** menghapus sepatu sepenuhnya: budget maksimum (sepatu tanpa harga dikecualikan) dan merek yang dipilih.
+2. Setiap sepatu yang tersisa diberi skor 0-1 pada setiap kriteria yang dipilih user. Kriteria "Any" dilewati.
+3. Bobot dasar: tujuan 35, cushioning 20, bobot 15, heel drop 15, carbon plate 10, skor umum 5.
+   Bobot dari kriteria yang aktif diskalakan ulang agar totalnya 100, sehingga skor akhir selalu 0-100.
+4. Rentang (band): cushioning berdasarkan stack height (rendah < 38 mm, sedang 38-41,9, tinggi >= 42); bobot (ringan < 230 g,
+   sedang 230-279,9, berat >= 280); heel drop (rendah <= 6 mm, sedang <= 8, tinggi > 8).
+   Band yang tepat mendapat nilai penuh, band di sebelahnya mendapat setengah nilai.
+5. Tujuan: kategori yang tepat = nilai penuh, kategori yang terkait = setengah nilai. Cushioning menggabungkan 60% band stack
+   dan 40% profil kategori (Max Cushion = tinggi, Daily/Stability = sedang, Speed/Racing = rendah).
+6. Spesifikasi yang kosong tidak pernah dihitung sebagai kecocokan. Hasil diurutkan berdasarkan skor (jika sama: skor dataset, lalu nama model).
 
 ## Group members
 | Name | NIM | Class |
